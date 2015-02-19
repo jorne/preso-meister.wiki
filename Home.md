@@ -9,4 +9,5 @@ Resources:
     Javascript real-time bidirectional event-based communication
 * **Node.JS** - <http://nodejs.org/>  
     Javascript application platform
-* 
+* **ExpressJS** - <http://expressjs.com/>
+    Fast, unopinionated, minimalist web framework for Node.js
