@@ -11,6 +11,7 @@
 * Make notes
 * Send notes to my email address
 * Drawing (whiteboard)
+* Presenter view
 
 **Pi**
 * Setup WLAN AP
