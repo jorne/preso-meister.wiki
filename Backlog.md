@@ -1,7 +1,7 @@
 **Presomeister**
 
 1. ~~Sync slave slide progress with master~~
-1. Authentication on master
+1. ~~Authentication on master~~
 1. Free browsing on slave (detach and attach)
 1. I have a question
 1. Choose presentation from list on master
