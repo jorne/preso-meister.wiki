@@ -16,5 +16,5 @@
 
 **Pi**
 * ~~Start presomeister on boot~~
+* ~~Run Pi on batteries~~
 * Setup WLAN AP
-* Run Pi on batteries
