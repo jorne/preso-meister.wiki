@@ -14,6 +14,6 @@
 * Presenter view
 
 **Pi**
+* ~~Start presomeister on boot~~
 * Setup WLAN AP
-* Start presomeister on boot
 * Run Pi on batteries
