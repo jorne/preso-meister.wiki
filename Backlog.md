@@ -7,6 +7,7 @@
 
 **Presomeister bonus**
 * Convert pptx to reveal
+* Voting
 * Make notes
 * Send notes to my email address
 * Drawing (whiteboard)
