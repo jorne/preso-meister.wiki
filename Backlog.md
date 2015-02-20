@@ -1,14 +1,14 @@
 **Presomeister**
-* Sync slave slide progress with master
-* Free browsing on slave
-* I have a question
-* Make notes
-* Send notes to my email address
+1 Sync slave slide progress with master
+2 I have a question
+3 Free browsing on slave
+4 Choose presentation from list on master
 
 **Presomeister bonus**
-* Drawing (whiteboard)
 * Convert pptx to reveal
-* Choose presentation from list on master
+* Make notes
+* Send notes to my email address
+* Drawing (whiteboard)
 
 **Pi**
 * Setup WLAN AP
