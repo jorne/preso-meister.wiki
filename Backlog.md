@@ -1,8 +1,8 @@
 **Presomeister**
 1. Sync slave slide progress with master
-2. I have a question
-3. Free browsing on slave
-4. Choose presentation from list on master
+1. I have a question
+1. Free browsing on slave
+1. Choose presentation from list on master
 
 **Presomeister bonus**
 * Convert pptx to reveal
